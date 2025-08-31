@@ -1,0 +1,11 @@
+import { formatPriceValue } from '@/lib';
+import { cn } from '@/lib/utils';
+
+interface Props {
+  value: number;
+  className?: string;
+}
+
+export const CartItemDetailsPrice: React.FC<Props> = ({ value, className }) => {
+  return <h2 className={cn('font-bold', className)}>{formatPriceValue(value)} ₴</h2>;
+};
